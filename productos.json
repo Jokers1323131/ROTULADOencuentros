@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "leche",
+        "produccion": "2025-10-14",
+        "vencimiento": "2025-10-20"
+    },
+    {
+        "nombre": "maracuya",
+        "produccion": "2025-08-21",
+        "vencimiento": "2025-08-22"
+    }
+]
